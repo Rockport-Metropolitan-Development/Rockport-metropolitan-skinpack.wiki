@@ -91,5 +91,7 @@ same as **"Last new livery"** but with Rockport Transit Museum text added on the
 As LVP only owned few 81-717 units, the LVP livery pool is small.
 
 **Active livery**
+
 **Ownership change**
+
 **Museum**
