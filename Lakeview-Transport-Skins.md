@@ -91,7 +91,13 @@ same as **"Last new livery"** but with Rockport Transit Museum text added on the
 As LVP only owned few 81-717 units, the LVP livery pool is small.
 
 **Active livery**
+![](https://raw.githubusercontent.com/Rockport-Metropolitan-Development/rockport-metropolitan-wiki/main/pictures/lvp-717-active.jpg)
+With Ezh3's, 717's what LVP had only few units had the cleanest liveries.
 
 **Ownership change**
+![](https://raw.githubusercontent.com/Rockport-Metropolitan-Development/rockport-metropolitan-wiki/main/pictures/lvp-717-owc.jpg)
+Temp livery until RPM repainted all in revue-service LVP trains.
 
 **Museum**
+![](https://raw.githubusercontent.com/Rockport-Metropolitan-Development/rockport-metropolitan-wiki/main/pictures/lvp-717-rptm.jpg)
+Only "Young" 717 what was given to Rockport Transport museum.
